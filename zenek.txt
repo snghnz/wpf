@@ -1,0 +1,28 @@
+Eloado;Cim;Mufaj;Hossz
+Queen;Bohemian Rhapsody;Rock;5:55
+The Weeknd;Blinding Lights;Pop;3:20
+Tankcsapda;Mennyország Tourist;Rock;3:52
+Daft Punk;Get Lucky;Elektronikus;6:09
+Eminem;Lose Yourself;Rap;5:26
+Quimby;Most múlik pontosan;Alternatív;4:10
+Linkin Park;Numb;Rock;3:07
+Dua Lipa;Levitating;Pop;3:23
+Avicii;Wake Me Up;Elektronikus;4:07
+Punnany Massif;Telik;Rap;4:40
+Hooligans;Szabadnak születtél;Rock;4:13
+Imagine Dragons;Believer;Alternatív;3:24
+Billie Eilish;bad guy;Pop;3:14
+Kendrick Lamar;HUMBLE.;Rap;2:57
+AC/DC;Highway to Hell;Rock;3:28
+Calvin Harris;Summer;Elektronikus;3:43
+Bagossy Brothers Company;Olyan ő;Alternatív;3:37
+ByeAlex;Kedvesem;Pop;3:01
+Nirvana;Smells Like Teen Spirit;Rock;5:01
+Majka & Curtis;Belehalok;Rap;3:30
+Martin Garrix;Animals;Elektronikus;5:04
+Arctic Monkeys;Do I Wanna Know?;Alternatív;4:32
+Ed Sheeran;Shape of You;Pop;3:53
+Republic;Repül a bálna;Rock;4:12
+Drake;God's Plan;Rap;3:19
+Disclosure;Latch;Elektronikus;4:15
+Coldplay;Viva la Vida;Alternatív;4:02

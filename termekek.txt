@@ -1,0 +1,24 @@
+Nev;Kategoria;Ar;Keszlet
+Kakaós csiga;Pékáru;350;18
+Pizzás csiga;Pékáru;420;0
+Túrós táska;Pékáru;390;9
+Sajtos pogácsa;Pékáru;120;40
+Croissant;Pékáru;330;6
+Kifli;Pékáru;60;50
+Sonkás szendvics;Szendvics;690;12
+Szalámis szendvics;Szendvics;720;8
+Rántott húsos szendvics;Szendvics;990;4
+Tojáskrémes szendvics;Szendvics;650;3
+Vegán wrap;Szendvics;890;5
+Ásványvíz 0,5 l;Ital;250;30
+Narancslé 0,33 l;Ital;390;14
+Kakaó 0,5 l;Ital;360;10
+Jeges tea 0,5 l;Ital;420;16
+Energiaital 0,25 l;Ital;590;7
+Túró Rudi;Édesség;220;25
+Csokis keksz;Édesség;290;11
+Müzliszelet;Édesség;250;15
+Gumicukor;Édesség;390;2
+Alma;Gyümölcs;150;20
+Banán;Gyümölcs;180;0
+Mandarin (3 db);Gyümölcs;290;9
